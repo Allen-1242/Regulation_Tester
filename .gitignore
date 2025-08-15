@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+.venv/
+venv/
+
+# Streamlit
+.streamlit/
+.streamlit/secrets.toml
+
+# FAISS / embeddings
+embeddings/
+*.faiss
+*.index
+
+# Data JSON outputs
+data_json/
+
+# Logs
+*.log
+
+# OS-specific
+.DS_Store
+Thumbs.db
+data/*.jsonl.xz
+data/*.jsonl.xz
+data/*.jsonl.xz
+data/*.jsonl.xz
+data/*.jsonl.xz
+data/
